@@ -9,7 +9,7 @@ export default defineConfig({
     tailwindcss(),
   ],
   // base for github pages
-  base: '/real-estate/',
+  base: '/real-estate',
   server:{
     allowedHosts: ['climate-anime-pulse.ngrok-free.dev'],
   }
