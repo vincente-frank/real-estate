@@ -19,7 +19,7 @@ const Contacts = () => {
                 {/* heading */}
                 <div className='md:col-span-6'>
                     <h2 className='font-momo font-black capitalize tracking-widest
-                    text-[16px] md:text-[2rem] py-3 '>gwamaka</h2>
+                    text-[16px] md:text-[2rem] py-3 '>estate agency</h2>
                     <p className='font-nova text-black/70 text-[16px] py-3
                     md:text-[24px] ' >
                         Lorem ipsum dolor sit amet consectetur, adipisicing elit.
@@ -47,7 +47,7 @@ const Contacts = () => {
                         <div className='flex flex-col items-start my-3 '>
                             <p className='font-nova capitalize font-black text-[16px]
                             py-2 '>email address</p>
-                            <input type="email" placeholder='info@gwamaka.com' required
+                            <input type="email" placeholder='info@estateagency.com' required
                             className='w-full outline-none border-b border-black/70
                             px-2 py-1 rounded-[.2rem] border-b-2 ' />
                         </div>

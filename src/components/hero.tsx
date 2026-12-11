@@ -48,7 +48,7 @@ const Hero = () => {
                 <h1 className='pt-[12rem] font-momo text-[16px] font-black
                 pb-4 text-white md:pt-18 md:pt-[13rem] '>
                     <span className='inline-block capitalize word1
-                    md:text-[3rem] '>gwamaka real estates</span> <br />
+                    md:text-[3rem] '>real estates agency</span> <br />
                     <span className='inline-block font-thin lowercase
                     tracking-wide font-nova text-[20px] md:text-[3rem] word2
                      '>&nbsp;& constructions</span>

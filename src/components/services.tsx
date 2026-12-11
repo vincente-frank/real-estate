@@ -108,7 +108,7 @@ const Services = () => {
                     Laudantium earum tenetur odio.
                     </p>
                     {/* the image */}
-                    <img src="/hero2.webp" alt=""
+                    <img src="hero2.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}
@@ -128,7 +128,7 @@ const Services = () => {
                     Laudantium earum tenetur odio.
                     </p>
                     {/* the image */}
-                    <img src="/hero2.webp" alt=""
+                    <img src="hero2.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}
@@ -148,7 +148,7 @@ const Services = () => {
                     Laudantium earum tenetur odio.
                     </p>
                     {/* the image */}
-                    <img src="/hero2.webp" alt=""
+                    <img src="hero2.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}
@@ -168,7 +168,7 @@ const Services = () => {
                     Laudantium earum tenetur odio.
                     </p>
                     {/* the image */}
-                    <img src="/hero2.webp" alt=""
+                    <img src="hero2.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}

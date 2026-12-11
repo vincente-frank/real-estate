@@ -87,7 +87,7 @@ const Values = () => {
             </div>
             {/* sketched image div */}
             <div>
-                <img src="/sketch.webp" alt="" className='values-image' />
+                <img src="sketch.webp" alt="" className='values-image' />
                 <div className='flex flex-col item-center justify-center
                 md:flex-row md:justify-evenly '>
                     <p className='font-momo font-medium capitalize innovative

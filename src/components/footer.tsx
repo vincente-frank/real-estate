@@ -74,14 +74,14 @@ const Footer = () => {
             <div className="text-center ">
                 <p className="text-center font-nova capitalize 
                 text-[28px] font-black md:text-[7rem] ">
-                    <span className="inline-block ">gwamaka real estates</span>
+                    <span className="inline-block ">real estates agency</span>
                     <span className="inline-block " >&nbsp;& constructions.</span>
                 </p>
             </div>
             {/* rights div */}
             <div className="text-center ">
                 <p className="text-black/70 capitalize md:py-2 md:text-[24px]
-                ">&nbsp;2026 all rights preserved.</p>
+                ">&nbsp;2026 all rights reserved.</p>
             </div>
         </section>
 

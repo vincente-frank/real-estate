@@ -32,7 +32,7 @@ const NavigationComponent = () => {
             {/* logo */}
             <div>
                 <h1 className='font-momo tracking-wide font-black
-                capitalize cursor-pointer '>gwamaka</h1>
+                capitalize cursor-pointer '>estates</h1>
             </div>
             {/* menu icon logic */}
             <div className=''>
@@ -84,7 +84,7 @@ const NavigationComponent = () => {
             {/* logo */}
             <div>
                 <h1 className='font-momo tracking-wide font-black
-                capitalize cursor-pointer '>gwamaka</h1>
+                capitalize cursor-pointer '>estates</h1>
             </div>
             {/* navigation */}
             <div>
