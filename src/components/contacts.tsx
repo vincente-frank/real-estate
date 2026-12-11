@@ -22,10 +22,12 @@ const Contacts = () => {
                     text-[16px] md:text-[2rem] py-3 '>estate agency</h2>
                     <p className='font-nova text-black/70 text-[16px] py-3
                     md:text-[24px] ' >
-                        Lorem ipsum dolor sit amet consectetur, adipisicing elit.
-                        Magni possimus veritatis recusandae assumenda debitis
-                        molestias tempore sint ex! Deleniti repellendus dignissimos
-                        enim recusandae non.
+                    Looking for your next property opportunity or
+                    planning a construction project? We are here to
+                    help. Get in touch with our team to discuss your
+                    requirements, explore our services and discover
+                    how we can bring your vision to life. We look
+                    forward to hearing from you.
                     </p>
                     <img src="sketch.webp" alt=""
                     className='hidden md:block h-[15rem] w-full rounded-[.2rem] '

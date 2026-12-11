@@ -63,22 +63,22 @@ const Clients = () => {
                 {/* client one */}
                 <div>
                     <p className='font-momo font-black text-[24px]
-                    text-black/50 tracking-wide '>epek</p>
+                    text-black/50 tracking-wide '>property</p>
                 </div>
                 {/* client two */}
                 <div>
                     <p className='font-momo font-black text-[24px]
-                    text-black/50 tracking-wide '>epek</p>
+                    text-black/50 tracking-wide '>design</p>
                 </div>
                 {/* client three */}
                 <div>
                     <p className='font-momo font-black text-[24px]
-                    text-black/50 tracking-wide '>epek</p>
+                    text-black/50 tracking-wide '>build</p>
                 </div>
                 {/* client four */}
                 <div>
                     <p className='font-momo font-black text-[24px]
-                    text-black/50 tracking-wide '>epek</p>
+                    text-black/50 tracking-wide '>develop</p>
                 </div>
             </div>
 

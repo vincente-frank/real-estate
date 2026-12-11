@@ -56,8 +56,10 @@ const Hero = () => {
                 {/* descriptions */}
                 <p className='font-nova tracking-wide text-[24px] font-thin
                 py-4 text-white md:pr-[16rem] md:text-[32px] description '>
-                    Lorem ipsum dolor sit amet, consectetur adipisicing elit.
-                    Rem quisquam provident ducimus?
+                Discover property opportunities and construction
+                solutions designed around your vision. We are committed
+                to building quality spaces and shaping the future of
+                real estate.
                 </p>
                 {/* linkk or button to contacts us */}
                 <a href="#services"

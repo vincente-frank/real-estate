@@ -62,8 +62,12 @@ const Property = () => {
                  text-[24px] py-3 md:text-[2.4rem] property-title '>renting house & sell property</h2>
                 <p className='font-nova text-[18px] py-3 text-black/70 md:text-[24px]
                 md:pr-[28rem] md:text-[32px] property-description '>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Deserunt ut soluta fugit!
+                    Discover property opportunities that match your
+                    needs and aspirations. Whether you are looking to
+                    rent a home, purchase your ideal property or sell
+                    your existing investment, we provide reliable real
+                    estate solutions to make every transaction
+                    straightforward and rewarding.
                 </p>
             </div>
             {/* property carousel container */}
@@ -79,7 +83,7 @@ const Property = () => {
                 effect="fade"
                 loop={true}
                 slidesPerView={1}>
-                    {/* the first carousel */}
+                    {/* iconic project highlights */}
                     <SwiperSlide style={{height:"auto"}}
                      className="bg-white rounded-[1rem] p-3 ">
                         <p className="font-nova text-black/40 capitalize
@@ -98,18 +102,22 @@ const Property = () => {
                             from-white to-sky-300/20 "></div>
                         </div>
                      </SwiperSlide>
-                    {/* the second carousel */}
+                    {/* architectural vision and design */}
                     <SwiperSlide style={{height:"auto"}}
                      className="bg-white rounded-[1rem] p-3 ">
                         <p className="font-nova text-black/40 capitalize
                         py-2 font-black md:text-[24px] ">discover</p>
                         <h3 className="font-momo capitalize font-black
-                        tracking-widest py-2 md:text-[32px] ">iconic project highlights</h3>
+                        tracking-widest py-2 md:text-[32px] 
+                        ">Architectural Vision & Design</h3>
                         <p className="font-nova text-[18px] text-black/70 py-3
                         md:text-[24px] md:pr-[20rem] md:pb-6 ">
-                            Dive into detailed case studies of remarkable
-                            architectural projects, showcasing creativity,
-                            and sustainability
+                        Explore our approach to thoughtful architecture,
+                        where innovative design meets practical
+                        functionality. We focus on creating distinctive
+                        spaces that reflect modern lifestyles,
+                        complement their surroundings and stand the
+                        test of time.
                         </p>
                         <div className="bg-[url('/hero2.webp')] bg-cover relative
                         h-[11.8rem] md:h-[20rem] bg-right rounded-[.3rem] ">
@@ -117,18 +125,22 @@ const Property = () => {
                         from-white to-sky-300/20 "></div>
                         </div>
                     </SwiperSlide>
-                    {/* the third carousel */}
+                    {/* building tomorrow's communities */}
                     <SwiperSlide style={{height:"auto"}}
                      className="bg-white rounded-[1rem] p-3 ">
                         <p className="font-nova text-black/40 capitalize
-                        py-2 font-black md:text-[24px] ">discover</p>
+                        py-2 font-black md:text-[24px] 
+                        ">Our Expertise</p>
                         <h3 className="font-momo capitalize font-black
-                        tracking-widest py-2 md:text-[32px] ">iconic project highlights</h3>
+                        tracking-widest py-2 md:text-[32px] 
+                        ">Building Tomorrow's Communities</h3>
                         <p className="font-nova text-[18px] text-black/70 py-3
                         md:text-[24px] md:pr-[20rem] md:pb-6 ">
-                            Dive into detailed case studies of remarkable
-                            architectural projects, showcasing creativity,
-                            and sustainability
+                        From initial concepts to completed developments,
+                        we are committed to delivering quality
+                        construction solutions. Every project is guided
+                        by careful planning, attention to detail and
+                        a dedication to creating lasting value.
                         </p>
                         <div className="bg-[url('/sketch.webp')] bg-cover relative
                         h-[11.8rem] md:h-[20rem] bg-right rounded-[.3rem] ">

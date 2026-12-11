@@ -80,8 +80,10 @@ const Services = () => {
                     <h3 className=' font-bold text-[18px] capitalize tracking-wide
                      '>urban planning</h3>
                     <p className='py-3 '>
-                        Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                        Laudantium earum tenetur odio.
+                    Creating well-planned spaces through strategic land
+                    use, modern infrastructure and sustainable
+                    development, helping shape the future of growing
+                    communities.
                     </p>
                     {/* the image */}
                     <img src="hero2.webp" alt=""
@@ -104,8 +106,10 @@ const Services = () => {
                     <h3 className=' font-bold text-[18px] capitalize tracking-wide
                     '>feasibility studies</h3>
                     <p className='py-3 '>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Laudantium earum tenetur odio.
+                    We evaluate project potential through detailed
+                    research, financial assessments and site analysis,
+                    helping you make confident, well-informed property
+                    and development decisions.
                     </p>
                     {/* the image */}
                     <img src="hero2.webp" alt=""
@@ -124,8 +128,9 @@ const Services = () => {
                     <h3 className=' font-bold text-[18px] capitalize tracking-wide
                     '>interior design</h3>
                     <p className='py-3 '>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Laudantium earum tenetur odio.
+                    Transforming interiors into beautiful, functional
+                    spaces through thoughtful design, carefully
+                    selected finishes and attention to every detail.
                     </p>
                     {/* the image */}
                     <img src="hero2.webp" alt=""
@@ -144,8 +149,10 @@ const Services = () => {
                     <h3 className=' font-bold text-[18px] capitalize tracking-wide
                     '>landscaping design</h3>
                     <p className='py-3 '>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Laudantium earum tenetur odio.
+                    Creating inspiring outdoor environments through
+                    thoughtful landscape planning, natural elements
+                    and functional designs that enhance the beauty
+                    and value of every property.
                     </p>
                     {/* the image */}
                     <img src="hero2.webp" alt=""
@@ -164,8 +171,10 @@ const Services = () => {
                     <h3 className=' font-bold text-[18px] capitalize tracking-wide
                     '>building renovation</h3>
                     <p className='py-3 '>
-                    Lorem ipsum dolor sit amet consectetur adipisicing elit.
-                    Laudantium earum tenetur odio.
+                    Giving existing properties a new lease of life
+                    through expert renovation, modern upgrades and
+                    quality finishes that enhance functionality,
+                    appearance and value.
                     </p>
                     {/* the image */}
                     <img src="hero2.webp" alt=""
