@@ -8,6 +8,8 @@ export default defineConfig({
     react(),
     tailwindcss(),
   ],
+  // base for github pages
+  base: 'real-estate/',
   server:{
     allowedHosts: ['climate-anime-pulse.ngrok-free.dev'],
   }
