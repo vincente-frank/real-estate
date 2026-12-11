@@ -27,7 +27,7 @@ const Contacts = () => {
                         molestias tempore sint ex! Deleniti repellendus dignissimos
                         enim recusandae non.
                     </p>
-                    <img src="/sketch.webp" alt=""
+                    <img src="sketch.webp" alt=""
                     className='hidden md:block h-[15rem] w-full rounded-[.2rem] '
                     />
                 </div>
