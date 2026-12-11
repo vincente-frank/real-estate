@@ -88,7 +88,7 @@ const Services = () => {
                     {/* the image */}
                     <img src="building.webp" alt=""
                     className='rounded-[1rem] md:h-[40rem] w-full saturate-200
-                    object-cover object-center '
+                    object-cover object-center aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#contacts"
@@ -113,7 +113,7 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="house.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200 '
+                    className='rounded-[1rem] w-full saturate-200 aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#property"
@@ -134,7 +134,8 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="house2.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200 '
+                    className='rounded-[1rem] w-full saturate-200
+                    aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#values"
@@ -156,7 +157,8 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="house3.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200 '
+                    className='rounded-[1rem] w-full saturate-200
+                    aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#contacts"
@@ -178,7 +180,8 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="sketch3.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200 '
+                    className='rounded-[1rem] w-full saturate-200
+                    aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#services"
