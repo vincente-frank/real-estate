@@ -58,52 +58,56 @@ const Team = () => {
             {/* team container div */}
             <div className="flex items-start justify-start flex-col gap-6
             md:flex-row the-team " >
-                {/* first member of the team */}
-                <div className="bg-[url('/hero.webp')] h-[20rem] w-full bg-cover
-                bg-center relative rounded-[1rem] cursor-pointer ">
+                {/* aisha agbegbi */}
+                <div className="bg-[url('/headshot.webp')] h-[20rem] w-full bg-cover
+                bg-[23%_12%] relative rounded-[1rem] cursor-pointer ">
                     <div className="absolute inset-0 bg-gradient-to-t
                     from-sky-400 to-transparent rounded-[1rem] "></div>
                     {/* content */}
                     <div className="z-10 text-black absolute bottom-5 left-5 right-5
                     text-left font-nova ">
-                        <h3 className="font-black capitalize text-[20px] "> aisha yahya </h3>
+                        <h3 className="font-black capitalize text-[20px] 
+                        "> aisha agbegbi </h3>
                         <p className="py-1">legal officer</p>
                     </div>
                 </div>
-                {/* second member of the team */}
-                <div className="bg-[url('/hero.webp')] h-[20rem] w-full bg-cover
-                bg-center relative rounded-[1rem] cursor-pointer ">
+                {/* emmanuel okoye */}
+                <div className="bg-[url('/headshot2.webp')] h-[20rem] w-full bg-cover
+                bg-[23%_23%] relative rounded-[1rem] cursor-pointer ">
                     <div className="absolute inset-0 bg-gradient-to-t
                     from-sky-400 to-transparent rounded-[1rem] "></div>
                     {/* content */}
                     <div className="z-10 text-black absolute bottom-5 left-5 right-5
                     text-left font-nova ">
-                        <h3 className="font-black capitalize text-[20px] "> aisha yahya </h3>
-                        <p className="py-1">legal officer 2</p>
+                        <h3 className="font-black capitalize text-[20px] 
+                        "> emmanuel okoye </h3>
+                        <p className="py-1">sales manager</p>
                     </div>
                 </div>
-                {/* third member of the team */}
-                <div className="bg-[url('/hero.webp')] h-[20rem] w-full bg-cover
-                bg-center relative rounded-[1rem] cursor-pointer ">
+                {/* sarah james */}
+                <div className="bg-[url('/headshot3.webp')] h-[20rem] w-full bg-cover
+                bg-[23%_40%] relative rounded-[1rem] cursor-pointer ">
                     <div className="absolute inset-0 bg-gradient-to-t
                     from-sky-400 to-transparent rounded-[1rem] "></div>
                     {/* content */}
                     <div className="z-10 text-black absolute bottom-5 left-5 right-5
                     text-left font-nova ">
-                        <h3 className="font-black capitalize text-[20px] "> aisha yahya </h3>
-                        <p className="py-1">legal officer 3</p>
+                        <h3 className="font-black capitalize text-[20px] 
+                        "> sarah james </h3>
+                        <p className="py-1">junior architect</p>
                     </div>
                 </div>
-                {/* fourth member of the team */}
-                <div className="bg-[url('/hero.webp')] h-[20rem] w-full bg-cover
-                bg-center relative rounded-[1rem] cursor-pointer ">
+                {/* elisha zebedayo */}
+                <div className="bg-[url('/headshot4.webp')] h-[20rem] w-full bg-cover
+                bg-[23%_23%] relative rounded-[1rem] cursor-pointer ">
                     <div className="absolute inset-0 bg-gradient-to-t
                     from-sky-400 to-transparent rounded-[1rem] "></div>
                     {/* content */}
                     <div className="z-10 text-black absolute bottom-5 left-5 right-5
                     text-left font-nova ">
-                        <h3 className="font-black capitalize text-[20px] "> aisha yahya </h3>
-                        <p className="py-1">legal officer 4</p>
+                        <h3 className="font-black capitalize text-[20px] 
+                        "> elisha zebedayo </h3>
+                        <p className="py-1">senior architect</p>
                     </div>
                 </div>
             </div>

@@ -29,7 +29,7 @@ const Contacts = () => {
                     how we can bring your vision to life. We look
                     forward to hearing from you.
                     </p>
-                    <img src="sketch.webp" alt=""
+                    <img src="sketch2.webp" alt=""
                     className='hidden md:block h-[15rem] w-full rounded-[.2rem] '
                     />
                 </div>

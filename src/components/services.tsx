@@ -86,7 +86,7 @@ const Services = () => {
                     communities.
                     </p>
                     {/* the image */}
-                    <img src="hero2.webp" alt=""
+                    <img src="building.webp" alt=""
                     className='rounded-[1rem] md:h-[40rem] w-full saturate-200
                     object-cover object-center '
                     />
@@ -112,7 +112,7 @@ const Services = () => {
                     and development decisions.
                     </p>
                     {/* the image */}
-                    <img src="hero2.webp" alt=""
+                    <img src="house.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}
@@ -133,7 +133,7 @@ const Services = () => {
                     selected finishes and attention to every detail.
                     </p>
                     {/* the image */}
-                    <img src="hero2.webp" alt=""
+                    <img src="house2.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}
@@ -155,7 +155,7 @@ const Services = () => {
                     and value of every property.
                     </p>
                     {/* the image */}
-                    <img src="hero2.webp" alt=""
+                    <img src="house3.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}
@@ -177,7 +177,7 @@ const Services = () => {
                     appearance and value.
                     </p>
                     {/* the image */}
-                    <img src="hero2.webp" alt=""
+                    <img src="sketch3.webp" alt=""
                     className='rounded-[1rem] w-full saturate-200 '
                     />
                     {/* link to contacts */}
