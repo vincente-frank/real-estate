@@ -15,7 +15,7 @@ const Hero = () => {
         let word2 = document.querySelector(".word2")
         let description = document.querySelector(".description")
         let link = document.querySelector(".link")
-        let duration = 2
+        let duration = 0.7
         const tl = gsap.timeline()
         .set(hero, {autoAlpha: 1})
         .from(word1, {opacity:0, xPercent:-100, ease:"back", duration:duration})

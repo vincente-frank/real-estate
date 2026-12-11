@@ -15,7 +15,7 @@ const Team = () => {
         let description = document.querySelector(".team-description")
         let theTeam = document.querySelector(".the-team")
         let team = document.querySelector(".team")
-        let duration = 1
+        let duration = 0.7
         const tl = gsap.timeline()
         .from(team, {opacity:0, scale:0.4, ease:"back", duration:duration})
         .from(title, {opacity:0, ease:"power1.inOut", duration:duration, y:80})

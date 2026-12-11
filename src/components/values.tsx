@@ -20,7 +20,7 @@ const Values = () => {
         let innovative = document.querySelector(".innovative")
         let functionality = document.querySelector(".functionality")
         let modern = document.querySelector(".modern")
-        let duration = 1
+        let duration = 0.7
         const tl = gsap.timeline()
         .from(values, {opacity:0, scale:0.4, y:80, duration:duration, ease:"power1"})
         .from(heading, {opacity:0, y:80, duration:duration, ease:"back"})

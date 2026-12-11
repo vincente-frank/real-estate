@@ -15,7 +15,7 @@ const Services = () => {
         let heading = document.querySelector(".title")
         let description = document.querySelector(".services-description")
         let services = document.querySelector(".services")
-        let duration = 1
+        let duration = 0.7
         const tl = gsap.timeline()
         .from(architecture, {opacity:0, scale:0, y:80,
             duration:duration, ease:"back.in"
@@ -84,7 +84,7 @@ const Services = () => {
                         Laudantium earum tenetur odio.
                     </p>
                     {/* the image */}
-                    <img src="/hero2.webp" alt=""
+                    <img src="hero2.webp" alt=""
                     className='rounded-[1rem] md:h-[40rem] w-full saturate-200
                     object-cover object-center '
                     />

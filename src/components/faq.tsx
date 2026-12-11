@@ -21,7 +21,7 @@ const FAQ = () => {
         let description = document.querySelector(".faq-description")
         let faq = document.querySelector(".faq")
         let theFaq = document.querySelector(".the-faq")
-        let duration = 1
+        let duration = 0.7
         const tl = gsap.timeline()
         .from(faq, {opacity:0, scale:0.4, ease:"back", duration:duration})
         .from(title, {opacity:0, ease:"power1.inOut", duration:duration, y:80})

@@ -14,7 +14,7 @@ const Clients = () => {
         let grip = document.querySelector(".grip")
         let heading = document.querySelector(".heading")
         let description = document.querySelector(".client-description")
-        let duration = 2
+        let duration = 0.7
         const tl = gsap.timeline()
         .from(grip, {opacity:0, y:80, scale:0.4, ease:"back.out", duration:duration})
         .from(heading, {opacity:0, xPercent:-250, ease:"back", duration:duration},"-=1.4")
