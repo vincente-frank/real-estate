@@ -87,7 +87,7 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="building.webp" alt=""
-                    className='rounded-[1rem] md:h-[40rem] w-full saturate-200
+                    className='rounded-[1rem] md:h-[60rem] w-full
                     object-cover object-center aspect-square '
                     />
                     {/* link to contacts */}
@@ -113,7 +113,7 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="house.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200 aspect-square '
+                    className='rounded-[1rem] w-full aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#property"
@@ -134,12 +134,13 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="house2.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200
+                    className='rounded-[1rem] w-full
                     aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#values"
-                    className='bg-white rounded-full absolute bottom-8 left-12 '>
+                    className='bg-white rounded-full absolute bottom-8
+                    left-12 md:bottom-12 '>
                     <ArrowUpRight className='size-7'/>
                     </a>
                     </div>
@@ -157,7 +158,7 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="house3.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200
+                    className='rounded-[1rem] w-full
                     aspect-square '
                     />
                     {/* link to contacts */}
@@ -180,13 +181,14 @@ const Services = () => {
                     </p>
                     {/* the image */}
                     <img src="sketch3.webp" alt=""
-                    className='rounded-[1rem] w-full saturate-200
+                    className='rounded-[1rem] w-full
                     aspect-square '
                     />
                     {/* link to contacts */}
                     <a href="#services"
-                    className='bg-white rounded-full absolute bottom-8 left-12 '>
-                    <ArrowUpRight className='size-7'/>
+                    className='bg-black rounded-full absolute bottom-8
+                    left-12 '>
+                    <ArrowUpRight className='size-7 text-white'/>
                     </a>
                     </div>
                 </div>
